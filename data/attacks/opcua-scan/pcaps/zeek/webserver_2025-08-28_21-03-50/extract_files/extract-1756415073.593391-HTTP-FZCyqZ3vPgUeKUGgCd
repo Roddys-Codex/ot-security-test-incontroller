@@ -1,0 +1,1 @@
+{"queries":[{"query":"SELECT mean(\"thermometer\") AS \"mean_thermometer\", mean(\"max_temp\") AS \"mean_max_temp\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() AND \"name\"='PLC' GROUP BY time(:interval:) FILL(null)"}]}

@@ -1,0 +1,1 @@
+{"url":"/chronograf/v1/sources/8/proxy","query":"SELECT \"pressure_gauge\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() AND \"name\"='PLC'","uuid":"b793e151-67f1-4801-bc7b-7662646ab2b1"}

@@ -1,0 +1,25 @@
+[2025-08-28 21:53:21.625] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:53:21.625] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:53:21.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:53:21.626] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:53:21.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:53:21.626] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+w

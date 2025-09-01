@@ -1,0 +1,1 @@
+{"url":"/chronograf/v1/sources/8/proxy","query":"SELECT mean(\"on_button\") AS \"mean_on_button\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() GROUP BY time(2500ms) FILL(none)","uuid":"6b859251-79e4-4c15-ad3a-b6f3365579bf"}

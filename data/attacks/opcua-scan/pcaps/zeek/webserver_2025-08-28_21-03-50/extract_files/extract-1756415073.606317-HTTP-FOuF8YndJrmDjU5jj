@@ -1,0 +1,1 @@
+{"url":"/chronograf/v1/sources/8/proxy","query":"SELECT \"drain_on\", \"heater_on\", \"water_on\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() AND \"name\"='PLC'","uuid":"720c61d2-9bc4-43de-8b6f-a82f71ac8a18"}

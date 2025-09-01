@@ -1,0 +1,1 @@
+{"queries":[{"query":"SELECT mean(\"on_button\") AS \"mean_on_button\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() GROUP BY time(:interval:) FILL(none)"}]}

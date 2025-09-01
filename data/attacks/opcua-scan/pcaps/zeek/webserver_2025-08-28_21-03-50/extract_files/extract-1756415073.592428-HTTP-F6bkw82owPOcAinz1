@@ -1,0 +1,1 @@
+{"url":"/chronograf/v1/sources/8/proxy","query":"SELECT \"level_sensor_high\", \"level_sensor_low\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now()","uuid":"8a50a60c-4dce-480c-9ec8-aaf9cb2c9a34"}

@@ -1,0 +1,1 @@
+{"url":"/chronograf/v1/sources/8/proxy","query":"SELECT mean(\"thermometer\") AS \"mean_thermometer\", mean(\"max_temp\") AS \"mean_max_temp\" FROM \"telegraf\".\"autogen\".\"modbus\" WHERE time > now() - 15m AND time < now() AND \"name\"='PLC' GROUP BY time(2500ms) FILL(null)","uuid":"a555fa80-a12c-4ff8-bf64-baea7709bbf4"}

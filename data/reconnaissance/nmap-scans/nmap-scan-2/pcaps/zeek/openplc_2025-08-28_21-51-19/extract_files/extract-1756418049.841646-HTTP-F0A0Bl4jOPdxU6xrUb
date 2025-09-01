@@ -1,0 +1,1604 @@
+[2025-08-28 21:54:01.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:01.827] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:01.834] [debug] Server: waiting for new client...
+[2025-08-28 21:54:01.834] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:01.834] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:01.836] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:01.934] [debug] Server: waiting for new client...
+[2025-08-28 21:54:01.934] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:01.934] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:01.936] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.020] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.020] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:02.020] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.020] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:02.021] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.022] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:02.023] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.023] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:02.024] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.024] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:02.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.025] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:02.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.025] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:02.026] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.026] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:02.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.027] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:02.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.027] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:02.035] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.035] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.035] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.037] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.135] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.135] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.135] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.137] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.219] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.219] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:02.220] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.221] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:02.222] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.222] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:02.222] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.222] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:02.224] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.224] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:02.225] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.225] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:02.225] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.225] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:02.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.226] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:02.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.227] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:02.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.227] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:02.235] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.235] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.235] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.237] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.336] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.336] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.336] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.338] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.420] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.420] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:02.421] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.421] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:02.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.422] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:02.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.422] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:02.424] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.424] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:02.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.425] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:02.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.425] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:02.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.426] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:02.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.426] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:02.427] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.427] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:02.436] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.436] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.436] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.438] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.536] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.536] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.536] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.538] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.620] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:02.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.620] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:02.621] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.621] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:02.622] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.622] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:02.623] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.623] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:02.625] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.625] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:02.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.626] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:02.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.626] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:02.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.627] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:02.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.627] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:02.636] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.636] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.636] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.638] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.736] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.736] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.736] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.738] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.820] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.820] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:02.821] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.821] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:02.821] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.821] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:02.822] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.822] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:02.823] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.823] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:02.824] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.824] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:02.826] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.826] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:02.826] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.826] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:02.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.827] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:02.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:02.827] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:02.837] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.837] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.837] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.839] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:02.937] [debug] Server: waiting for new client...
+[2025-08-28 21:54:02.937] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:02.937] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:02.939] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.020] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.020] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:03.021] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.021] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:03.021] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.021] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:03.022] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.022] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:03.023] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.023] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:03.024] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.024] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:03.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.025] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:03.026] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.026] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:03.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.027] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:03.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.027] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:03.037] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.037] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.037] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.039] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.137] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.137] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.137] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.139] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.220] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.220] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:03.221] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.221] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:03.221] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.221] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:03.222] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.222] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:03.224] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.224] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:03.224] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.224] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:03.225] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.225] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:03.225] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.225] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:03.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.226] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:03.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.227] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:03.238] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.238] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.238] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.239] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.338] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.338] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.338] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.340] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.420] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.420] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:03.421] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.421] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:03.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.422] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:03.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.422] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:03.424] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.424] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:03.424] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.424] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:03.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.425] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:03.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.426] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:03.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.426] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:03.427] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.427] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:03.438] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.438] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.438] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.440] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.538] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.538] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.538] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.540] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.620] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:03.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.620] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:03.621] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.621] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:03.622] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.622] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:03.623] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.623] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:03.624] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.624] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:03.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.626] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:03.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.626] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:03.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.627] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:03.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.627] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:03.638] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.638] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.638] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.640] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.739] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.739] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.739] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.740] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.820] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.820] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:03.821] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.821] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:03.821] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.821] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:03.822] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.822] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:03.824] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.824] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:03.824] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.824] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:03.825] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.825] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:03.826] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.826] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:03.826] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.826] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:03.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:03.827] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:03.839] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.839] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.839] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.841] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:03.939] [debug] Server: waiting for new client...
+[2025-08-28 21:54:03.939] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:03.939] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:03.941] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.020] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.020] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:04.021] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.021] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:04.022] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.022] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:04.022] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.022] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:04.024] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.024] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:04.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.025] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:04.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.025] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:04.026] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.026] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:04.026] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.026] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:04.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.027] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:04.039] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.039] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.039] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.041] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.140] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.140] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.140] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.142] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.220] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.220] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:04.221] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.221] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:04.221] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.221] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:04.222] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.222] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:04.223] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.223] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:04.225] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.225] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:04.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.226] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:04.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.226] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:04.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.227] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:04.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.227] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:04.240] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.240] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.240] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.241] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.340] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.340] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.340] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.342] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.420] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.420] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:04.421] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.421] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:04.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.422] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:04.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.422] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:04.424] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.424] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:04.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.425] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:04.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.425] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:04.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.426] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:04.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.426] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:04.427] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.427] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:04.441] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.441] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.441] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.442] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.541] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.541] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.541] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.543] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.620] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:04.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.620] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:04.621] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.621] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:04.623] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.623] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:04.624] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.624] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:04.625] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.625] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:04.625] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.625] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:04.626] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.626] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:04.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.627] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:04.627] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.627] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:04.641] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.641] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.641] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.643] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.742] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.742] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.742] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.744] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.819] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.819] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:04.821] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.821] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:04.822] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.822] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:04.822] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.822] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:04.824] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.824] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:04.825] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.825] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:04.825] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.825] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:04.826] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.826] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:04.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.827] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:04.827] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:04.827] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:04.842] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.842] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.842] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.844] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:04.942] [debug] Server: waiting for new client...
+[2025-08-28 21:54:04.942] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:04.942] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:04.944] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.019] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.019] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:05.021] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.021] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:05.022] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.022] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:05.023] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.023] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:05.024] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.024] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:05.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.025] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:05.025] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.025] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:05.026] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.026] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:05.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.027] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:05.027] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.027] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:05.042] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.042] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.042] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.044] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.143] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.143] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.143] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.145] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.220] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.220] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:05.220] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.220] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:05.221] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.221] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:05.222] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.222] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:05.223] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.223] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:05.224] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.225] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:05.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.226] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:05.226] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.226] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:05.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.227] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:05.227] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.227] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:05.243] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.243] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.243] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.245] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.343] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.343] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.343] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.345] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.420] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.420] [info] OPC UA Server: variable 'thermometer' was NOT written to.
+[2025-08-28 21:54:05.421] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.421] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+[2025-08-28 21:54:05.421] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.421] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:54:05.422] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.422] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:54:05.423] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=on_button
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.423] [info] OPC UA Server: variable 'on_button' was written to, by on_button
+[2025-08-28 21:54:05.425] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_high
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.425] [info] OPC UA Server: variable 'level_sensor_high' was NOT written to.
+[2025-08-28 21:54:05.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=heater_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.426] [info] OPC UA Server: variable 'heater_on' was NOT written to.
+[2025-08-28 21:54:05.426] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=drain_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.426] [info] OPC UA Server: variable 'drain_on' was NOT written to.
+[2025-08-28 21:54:05.427] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.427] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:54:05.427] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a22e0
+
+[2025-08-28 21:54:05.427] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:54:05.444] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.444] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.444] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.446] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.544] [debug] Server: waiting for new client...
+[2025-08-28 21:54:05.544] [debug] Server: Thread created for client ID: 13
+[2025-08-28 21:54:05.544] [warning] Error encountered in modbus slave 1
+[2025-08-28 21:54:05.546] [debug] Server: client ID: 13 has closed the connection
+[2025-08-28 21:54:05.620] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=thermometer
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nod

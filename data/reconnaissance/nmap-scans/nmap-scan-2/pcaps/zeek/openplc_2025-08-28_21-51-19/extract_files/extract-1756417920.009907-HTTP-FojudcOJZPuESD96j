@@ -1,0 +1,41 @@
+[2025-08-28 21:52:00.001] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=level_sensor_low
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a1d40
+
+[2025-08-28 21:52:00.001] [info] OPC UA Server: variable 'level_sensor_low' was NOT written to.
+[2025-08-28 21:52:00.001] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=pressure_gauge
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a1d40
+
+[2025-08-28 21:52:00.001] [info] OPC UA Server: variable 'pressure_gauge' was NOT written to.
+[2025-08-28 21:52:00.001] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=water_on
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a1d40
+
+[2025-08-28 21:52:00.001] [info] OPC UA Server: variable 'water_on' was NOT written to.
+[2025-08-28 21:52:00.001] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_pressure
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a1d40
+
+[2025-08-28 21:52:00.001] [info] OPC UA Server: variable 'max_pressure' was NOT written to.
+[2025-08-28 21:52:00.001] [debug] OPC UA Server: afterWriteValue called.
+                                  NodeId:       ns=1;s=max_temp
+                                  SessionID:    g=00000001-0000-0000-0000-000000000000
+                                  nodeContext?: true
+                                  hasValue?: true
+                                  value: 0x7f4d4f6a1d40
+
+[2025-08-28 21:52:00.001] [info] OPC UA Server: variable 'max_temp' was NOT written to.
+n
